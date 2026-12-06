@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<!-- nekoOS: JP carrier APN presets carried over from shiro's EvoX build.
+     These entries were present in the EvoX shipped apns-conf.xml but are
+     missing from the LineageOS upstream list. -->
+<apns version="8">
+    <apn
+        mcc="440"
+        mnc="50"
+        carrier="mineo Aプラン (au)"
+        apn="mineo.jp"
+        user="mineo@k-opti.com"
+        password="mineo"
+        authtype="2"
+        type="default,supl,ia"
+    />
+    <apn
+        mcc="440"
+        mnc="51"
+        carrier="mineo Aプラン (au)"
+        apn="mineo.jp"
+        user="mineo@k-opti.com"
+        password="mineo"
+        authtype="2"
+        type="default,supl,ia"
+    />
+    <apn
+        mcc="440"
+        mnc="20"
+        carrier="mineo Sプラン (SoftBank)"
+        apn="mineo-s.jp"
+        user="mineo@k-opti.com"
+        password="mineo"
+        authtype="2"
+        type="default,supl,ia"
+    />
+    <apn
+        mcc="440"
+        mnc="50"
+        carrier="au (LTE NET)"
+        apn="uno.au-net.ne.jp"
+        user="user@au.au-net.ne.jp"
+        password="au"
+        authtype="2"
+        type="default,supl,ia"
+    />
+    <apn
+        mcc="440"
+        mnc="51"
+        carrier="au (LTE NET)"
+        apn="uno.au-net.ne.jp"
+        user="user@au.au-net.ne.jp"
+        password="au"
+        authtype="2"
+        type="default,supl,ia"
+    />
+    <apn
+        mcc="440"
+        mnc="20"
+        carrier="SoftBank (plus.4g)"
+        apn="plus.4g"
+        user="plus"
+        password="4g"
+        authtype="2"
+        type="default,supl,ia"
+    />
+    <apn
+        mcc="440"
+        mnc="20"
+        carrier="Y!mobile"
+        apn="plus.acs.jp.v6"
+        user="ym"
+        password="ym"
+        authtype="2"
+        mmsc="http://mms-s"
+        mmsproxy="andmms.plusacs.ne.jp"
+        mmsport="8080"
+        type="default,ia,mms,supl,hipri"
+    />
+</apns>
